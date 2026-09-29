@@ -3,6 +3,18 @@ import { useState } from 'react'
 
 const newsItems = [
   {
+    date: '10/2026',
+    content: <>Will present <a href="https://arxiv.org/abs/2604.22191" className="font-medium text-teal-600 dark:text-teal-600 hover:underline">Behavioral Canaries</a> at COLM 2026, along with two papers at the <a href="https://haips.com/" className="font-medium text-teal-600 dark:text-teal-600 hover:underline">HAIPS workshop</a>.</>,
+  },
+  {
+    date: '10/2026',
+    content: <>Will present <a href="https://ieee-isope.org/program-2026/" className="font-medium text-teal-600 dark:text-teal-600 hover:underline">Scaffolding User Agency for Privacy in AI-Mediated Interactions</a> at IEEE ISoPE 2026 in New York City.</>,
+  },
+  {
+    date: '09/2026',
+    content: <>Selected as an <a href="https://www.aspencybersummit.org/scholars" className="font-medium text-teal-600 dark:text-teal-600 hover:underline">Aspen Cyber Summit Scholar</a> in the 2026 cohort.</>,
+  },
+  {
     date: '09/2026',
     content: <>Started as a Postdoctoral Fellow in the Department of Computer Science at Johns Hopkins University, advised by Yaxing Yao.</>,
   },
@@ -24,11 +36,11 @@ const newsItems = [
   },
   {
     date: '08/2025',
-    content: <>Attended SOUPS 2025 in Seattle and presented <a href="https://dl.acm.org/doi/abs/10.1145/3807953" className="font-medium text-teal-600 dark:text-teal-600 hover:underline">The Obvious Invisible Threat</a>.</>
+    content: <>Our privacy and AI literacy education work was featured by Notre Dame Engineering for its <a href="https://engineering.nd.edu/news/notre-dame-and-johns-hopkins-team-up-to-bring-digital-privacy-and-ai-literacy-education-to-the-smithsonian/" className="font-medium text-teal-600 dark:text-teal-600 hover:underline">Smithsonian collaboration</a>.</>
   },
   {
-    date: '07/2025',
-    content: <>Our privacy and AI literacy education work was featured by Notre Dame Engineering for its <a href="https://engineering.nd.edu/news/notre-dame-and-johns-hopkins-team-up-to-bring-digital-privacy-and-ai-literacy-education-to-the-smithsonian/" className="font-medium text-teal-600 dark:text-teal-600 hover:underline">Smithsonian collaboration</a>.</>
+    date: '08/2025',
+    content: <>Attended SOUPS 2025 in Seattle and presented <a href="https://dl.acm.org/doi/abs/10.1145/3807953" className="font-medium text-teal-600 dark:text-teal-600 hover:underline">The Obvious Invisible Threat</a>.</>
   },
   {
     date: '07/2025',

@@ -101,10 +101,12 @@ const honors = [
   {
     title: 'Aspen Cyber Summit Scholar',
     detail: '2026',
+    link: 'https://www.aspencybersummit.org/scholars',
   },
   {
     title: 'International Programme on AI Evaluation: Capabilities & Safety',
     detail: 'Inaugural Cohort, 2026',
+    link: 'https://ai-evaluation.org/2026-cohort',
   },
   {
     title: 'Advanced Researcher Award',
@@ -787,7 +789,18 @@ export default async function CV() {
               {honors.map(item => (
                 <li key={item.title} className="border-l border-back-subtle pl-4">
                   <strong className="font-semibold text-fore-primary">
-                    {item.title}
+                    {item.link ? (
+                      <a
+                        href={item.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:text-teal-700 hover:underline dark:hover:text-teal-400"
+                      >
+                        {item.title}
+                      </a>
+                    ) : (
+                      item.title
+                    )}
                   </strong>
                   , {item.detail}
                 </li>

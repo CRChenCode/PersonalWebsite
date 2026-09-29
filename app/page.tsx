@@ -491,7 +491,14 @@ export default async function Page() {
               >
                 Johns Hopkins University
               </a>
-              , advised by Dr. Yaxing Yao. I received my Ph.D. in Computer
+              , advised by{' '}
+              <a
+                href="https://www.cs.jhu.edu/~yaxing/"
+                className="font-medium text-teal-700 hover:underline dark:text-teal-400"
+              >
+                Dr. Yaxing Yao
+              </a>
+              . I received my Ph.D. in Computer
               Science and Engineering from
               the{' '}
               <a
