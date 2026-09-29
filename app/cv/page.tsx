@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 const contactLinks = [
   {
-    href: 'mailto:cchen25@nd.edu',
+    href: 'mailto:cchen343@jhu.edu',
     label: 'Email',
     icon: MailAt24,
   },
@@ -73,7 +73,7 @@ const experience = [
     title: 'Applied Scientist Intern',
     organization: 'Amazon, Seattle, WA',
     detail:
-      'Research focus: robustness and evaluation of tool-using conversational agents under uncertainty.',
+      'Led the development of Bench2Robust, a framework for evaluating tool-using AI agents under transient, persistent, and silent failures across more than 1,000 tasks. Identified a substantial gap between clean-task performance and failure-aware recovery, and developed Bayesian tool-reliability modeling and reinforcement-learning strategies to improve failure recovery while preserving performance when tools operate normally.',
     host: 'Hosts: Vy Nguyen and Ziji Zhang',
   },
   {
@@ -81,7 +81,7 @@ const experience = [
     title: 'Student Researcher',
     organization: 'Google, Sunnyvale, CA',
     detail:
-      'Research focus: privacy auditing for RL fine-tuned LLMs, including behavioral canaries for detecting unauthorized use of protected retrieved contexts in post-training.',
+      'Led the development of behavioral canaries, a method for auditing whether private retrieved context influences reinforcement-learning fine-tuning without relying on verbatim memorization. Designed controlled evaluations across retrieval-based tasks to measure privacy auditing performance while preserving downstream model utility; the resulting paper was accepted to COLM 2026.',
     host: 'Hosts: Dayu Yuan and Peter Kairouz',
   },
   {
@@ -98,6 +98,10 @@ const experience = [
 const entryGridClass = 'grid gap-3 py-3 sm:grid-cols-[132px_minmax(0,1fr)]'
 
 const honors = [
+  {
+    title: 'Aspen Cyber Summit Scholar',
+    detail: '2026',
+  },
   {
     title: 'International Programme on AI Evaluation: Capabilities & Safety',
     detail: 'Inaugural Cohort, 2026',
@@ -142,20 +146,21 @@ const preprints: CVPublication[] = [
   {
     year: '2026',
     id: 'P.2',
+    venue: 'arXiv preprint arXiv:2608.11977',
+    title:
+      'Retry, Switch, or Abstain? Learning Strategy-Aware Tool-Use Policies via Controlled Error Injection',
+    authors:
+      'Chaoran Chen, Vy Nguyen, Ziji Zhang, Abhinav Gullapalli, Ziyi Wang, Yuxuan Lu, Dakuo Wang, Jing Huang, Zhou Yu, and Jin Lai',
+    link: 'https://arxiv.org/abs/2608.11977',
+  },
+  {
+    year: '2026',
+    id: 'P.1',
     venue: 'arXiv preprint arXiv:2604.04918',
     title: 'Comparing Human Oversight Strategies for Computer-Use Agents',
     authors:
       'Chaoran Chen, Zhiping Zhang, Zeya Chen, Eryue Xu, Yinuo Yang, Ibrahim Khalilov, Simret A Gebreegziabher, Yanfang Ye, Ziang Xiao, Yaxing Yao, Tianshi Li, and Toby Jia-Jun Li',
     link: 'https://arxiv.org/abs/2604.04918',
-  },
-  {
-    year: '2026',
-    id: 'P.1',
-    venue: 'arXiv preprint arXiv:2605.08503',
-    title: 'NARRA-Gym for Evaluating Interactive Narrative Agents',
-    authors:
-      'Yue Huang, Yuchen Ma, Jiayi Ye, Wenjie Wang, Zipeng Ling, Xingjian Hu, Yuexing Hao, Zichen Chen, Zhangchen Xu, Yunhong He, Zhengqing Yuan, Yujun Zhou, Kehan Guo, Chaoran Chen, Toby Jia-Jun Li, Stefan Feuerriegel, and Xiangliang Zhang',
-    link: 'https://arxiv.org/abs/2605.08503',
   },
 ]
 
@@ -165,7 +170,7 @@ const journalPapers: CVPublication[] = [
     year: '2026',
     venue: 'ACM Transactions on AI Security and Privacy (TAISAP), 2026',
     title:
-      'The Obvious Invisible Threat: LLM-Powered GUI Agents’ Vulnerability to Fine-Print Injections',
+      'The Obvious Invisible Threat: Vulnerabilities of LLM-Powered GUI Agents to Adversarial UI Manipulations in Web Interaction Tasks',
     authors:
       'Chaoran Chen, Zhiping Zhang, Bingcan Guo, Shang Ma, Ibrahim Khalilov, Simret Gebreegziabher, Yanfang Ye, Ziang Xiao, Yaxing Yao, Tianshi Li, and Toby Jia-Jun Li',
     link: 'https://dl.acm.org/doi/10.1145/3807953',
@@ -173,6 +178,16 @@ const journalPapers: CVPublication[] = [
 ]
 
 const conferencePapers: CVPublication[] = [
+  {
+    id: 'C.15',
+    year: '2026',
+    venue:
+      'Accepted to the 3rd Conference on Language Modeling (COLM 2026)',
+    title:
+      'Behavioral Canaries: Auditing Private Retrieved Context Usage in RL Fine-Tuning',
+    authors: 'Chaoran Chen, Dayu Yuan, and Peter Kairouz',
+    link: 'https://arxiv.org/abs/2604.22191',
+  },
   {
     id: 'C.14',
     year: '2026',
@@ -199,22 +214,23 @@ const conferencePapers: CVPublication[] = [
     id: 'C.12',
     year: '2026',
     venue:
-      'Accepted to the 3rd Conference on Language Modeling (COLM 2026)',
-    title:
-      'Behavioral Canaries: Auditing Private Retrieved Context Usage in RL Fine-Tuning',
-    authors: 'Chaoran Chen, Dayu Yuan, and Peter Kairouz',
-    link: 'https://arxiv.org/abs/2604.22191',
-  },
-  {
-    id: 'C.11',
-    year: '2026',
-    venue:
       'Accepted to the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026)',
     title:
       'Programming by Chat: A Large-Scale Behavioral Analysis of 11,579 Real-World AI-Assisted IDE Sessions',
     authors:
       'Ningzhi Tang*, Chaoran Chen*, Zian Fang, Gelei Xu, Maria Dhakal, Yiyu Shi, Collin McMillan, Yu Huang, and Toby Jia-Jun Li',
     link: 'https://arxiv.org/abs/2604.00436',
+  },
+  {
+    id: 'C.11',
+    year: '2026',
+    venue:
+      'Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI 2026)',
+    title:
+      'Dark Patterns Meet GUI Agents: LLM Agent Susceptibility to Manipulative Interfaces and the Role of Human Oversight',
+    authors:
+      'Jingyu Tang*, Chaoran Chen*, Jiawen Li, Zhiping Zhang, Bingcan Guo, Ibrahim Khalilov, Simret Araya Gebreegziabher, Bingsheng Yao, Dakuo Wang, Yanfang Ye, Tianshi Li, Ziang Xiao, Yaxing Yao, and Toby Jia-Jun Li',
+    link: 'https://dl.acm.org/doi/10.1145/3772318.3791568',
   },
   {
     id: 'C.10',
@@ -233,24 +249,13 @@ const conferencePapers: CVPublication[] = [
     venue:
       'Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI 2026)',
     title:
-      'Dark Patterns Meet GUI Agents: LLM Agent Susceptibility to Manipulative Interfaces and the Role of Human Oversight',
-    authors:
-      'Jingyu Tang*, Chaoran Chen*, Jiawen Li, Zhiping Zhang, Bingcan Guo, Ibrahim Khalilov, Simret Araya Gebreegziabher, Bingsheng Yao, Dakuo Wang, Yanfang Ye, Tianshi Li, Ziang Xiao, Yaxing Yao, and Toby Jia-Jun Li',
-    link: 'https://dl.acm.org/doi/10.1145/3772318.3791568',
-  },
-  {
-    id: 'C.8',
-    year: '2026',
-    venue:
-      'Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI 2026)',
-    title:
       'Through the Lens of Human-Human Collaboration: A Configurable Research Platform for Exploring Human-Agent Collaboration',
     authors:
       'Bingsheng Yao, Jiaju Chen, Chaoran Chen, April Wang, Toby Jia-jun Li, and Dakuo Wang',
     link: 'https://dl.acm.org/doi/10.1145/3772318.3790879',
   },
   {
-    id: 'C.7',
+    id: 'C.8',
     year: '2026',
     venue:
       'Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI 2026)',
@@ -262,7 +267,7 @@ const conferencePapers: CVPublication[] = [
     note: 'Best Paper Honorable Mention Award',
   },
   {
-    id: 'C.6',
+    id: 'C.7',
     year: '2026',
     venue:
       'Proceedings of the 31st ACM Conference on Intelligent User Interfaces (IUI 2026)',
@@ -271,6 +276,16 @@ const conferencePapers: CVPublication[] = [
     authors:
       'Simret Araya Gebreegziabher, Yukun Yang, Charles Chiang, Hojun Yoo, Chaoran Chen, Hyo Jin Do, Zahra Ashktorab, Werner Geyer, Diego Gómez-Zará, and Toby Jia-Jun Li',
     link: 'https://dl.acm.org/doi/10.1145/3742413.3789219',
+  },
+  {
+    id: 'C.6',
+    year: '2026',
+    venue:
+      'The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026), Evaluations and Datasets Track',
+    title: 'NARRA-Gym for Evaluating Interactive Narrative Agents',
+    authors:
+      'Yue Huang, Yuchen Ma, Jiayi Ye, Wenjie Wang, Zipeng Ling, Xingjian Hu, Yuexing Hao, Zichen Chen, Zhangchen Xu, Yunhong He, Zhengqing Yuan, Yujun Zhou, Kehan Guo, Chaoran Chen, Toby Jia-Jun Li, Stefan Feuerriegel, and Xiangliang Zhang',
+    link: 'https://arxiv.org/abs/2605.08503',
   },
   {
     id: 'C.5',
@@ -328,6 +343,16 @@ const conferencePapers: CVPublication[] = [
 ]
 
 const workshopPapers: CVPublication[] = [
+  {
+    id: 'W.6',
+    year: '2026',
+    venue:
+      'IUI 2026 Workshop on Trustworthy Computer-Using Generalist Agents for Intelligent User Interfaces',
+    title:
+      'Beyond Task Completion: A Process-Oriented Framework for Evaluating Preference and Value Alignments in Computer-Using Agents',
+    authors:
+      'Yukun Yang, Simret Araya Gebreegziabher, Hojun Yoo, Charles Chiang, Chaoran Chen, Annalisa Szymanski, Hyo Jin Do, Zahra Ashktorab, Werner Geyer, Diego Gómez-Zará, and Toby Jia-Jun Li',
+  },
   {
     id: 'W.5',
     year: '2025',
@@ -399,6 +424,69 @@ const lightlyReviewedPublications: CVPublication[] = [
   },
 ]
 
+const mentoring = [
+  {
+    title: 'Undergraduate Students at Notre Dame',
+    items: [
+      { name: 'Alfonso Alcaraz Moreno', detail: 'B.S. in CS, 2026' },
+      { name: 'Louis Cao', detail: 'B.S. in CS, 2025' },
+      {
+        name: 'Leyang Li',
+        detail: 'B.S. in CS, 2024; first position Ph.D. student at JHU',
+      },
+      {
+        name: 'Luke Cao',
+        detail: 'B.S. in CS, 2024; first position SDE at Google',
+      },
+    ],
+  },
+  {
+    title: 'Students outside Notre Dame',
+    items: [
+      { name: 'Zixin Wang', detail: 'Ph.D. in CS, UMich, 2026' },
+      { name: 'Jiayi Ye', detail: 'B.S. in CS, Sichuan University, 2025' },
+      {
+        name: 'Bingcan Guo',
+        detail:
+          'M.S. in HCDE, U. Washington, 2025; first position Ph.D. student at UCLA',
+      },
+      { name: 'Daodao Zhou', detail: 'M.S. in CS, Virginia Tech, 2024' },
+    ],
+  },
+  {
+    title: 'Visiting Students',
+    items: [
+      { name: 'Xujia Liu', detail: 'U. Washington, Summer 2026' },
+      { name: 'Jiawen Liu', detail: 'Fudan University, Summer 2026' },
+      {
+        name: 'Jingyu Tang',
+        detail:
+          'Huazhong University of Science and Technology, Summer 2025; first position Ph.D. student at UT Austin',
+      },
+      {
+        name: 'Yan Xu',
+        detail:
+          'Nanjing University, Summer 2024; first position M.S. student at UCSD',
+      },
+      {
+        name: 'Tianlu Zhou',
+        detail:
+          'Tsinghua University, Summer 2024; first position M.S. student at U. Washington',
+      },
+      {
+        name: 'Wenxin Song',
+        detail:
+          'Chinese University of Hong Kong, Summer 2023; first position M.S. student at Columbia University',
+      },
+      {
+        name: 'Weijun Li',
+        detail:
+          'Zhejiang University, Summer 2023; first position Ph.D. student at UC Irvine',
+      },
+    ],
+  },
+]
+
 const teaching = [
   {
     period: 'Spring 2025',
@@ -428,24 +516,31 @@ const teaching = [
 
 const academicService = [
   {
-    title: 'Organizer / Program Committee Member',
-    items: [
-      'Human-Agent Collaboration Workshop at CHI 2026',
-      'HAIPS Workshop at CCS 2025',
-    ],
+    title: 'Organizer',
+    items: ['Human-Agent Collaboration Workshop at CHI 2026'],
+  },
+  {
+    title: 'Associate Chair / Area Chair',
+    items: ['CHI 2027', 'IAB Workshop at NeurIPS 2026'],
   },
   {
     title: 'Conference Reviewer',
-    items: [
-      'CHI 2023-2026',
-      'CSCW 2025',
-      'IUI 2025-2026',
-      'UIST 2026',
-      'ICLR Trustworthy AI Workshop 2026',
-    ],
+    items: ['CHI 2023-2026', 'CSCW 2025', 'IUI 2025-2026', 'UIST 2026'],
     featuredItems: [
       'Special recognitions for outstanding reviews at CHI 2024 LBW, CSCW 2025, IUI 2025-2026, CHI 2026, and UIST 2026',
     ],
+  },
+  {
+    title: 'Workshop Reviewer',
+    items: [
+      'HAIPS Workshop at CCS 2025',
+      'Trustworthy AI Workshop at ICLR 2026',
+      'HAIPS Workshop at COLM 2026',
+    ],
+  },
+  {
+    title: 'Artifact Evaluation Committee',
+    items: ['IEEE S&P 2027'],
   },
   {
     title: 'Journal Reviewer',
@@ -576,8 +671,8 @@ export default async function CV() {
             Chaoran Chen
           </h1>
           <p className="mt-3 text-sm leading-6 text-fore-subtle">
-            Department of Computer Science and Engineering, University of Notre
-            Dame.
+            Department of Computer Science, Whiting School of Engineering,
+            Johns Hopkins University.
           </p>
 
           <div className="mt-5 flex flex-wrap gap-2">
@@ -624,6 +719,7 @@ export default async function CV() {
               ['honors', 'Honors'],
               ['publications', 'Publications'],
               ['teaching', 'Teaching'],
+              ['mentoring', 'Mentoring'],
               ['service', 'Service'],
             ].map(([href, label]) => (
               <a
@@ -641,20 +737,23 @@ export default async function CV() {
           <Section id="profile" title="Research Profile">
             <div className="space-y-4">
               <p className="text-base leading-8 text-fore-subtle">
-                <b>Research interests:</b> Human-centered AI governance; AI
-                agents and human oversight; privacy auditing; usable privacy and
-                security; human-AI interaction.
+                <b>Research interests:</b> Human-AI interaction;
+                human-centered AI evaluation and auditing; AI privacy,
+                security, and governance; LLM and computer-use agents; human
+                oversight and information practices.
               </p>
               <p className="text-base leading-8 text-fore-subtle">
-                My research studies how AI systems reshape user agency, privacy,
-                and oversight across AI-mediated interactions, agentic
-                workflows, and model training pipelines. I design and evaluate
-                sociotechnical mechanisms for contextual privacy scaffolding,
-                behavioral auditing, and human oversight of LLM-powered agents.
-                My recent work focuses on detecting unauthorized use of
-                protected data in RL fine-tuning, supporting privacy decisions
-                in LLM applications, and evaluating oversight failures in GUI
-                agents.
+                I study how people understand, interact with, and govern
+                increasingly autonomous AI systems. My research develops
+                empirical methods and interactive systems for evaluating AI
+                agents across privacy, security, reliability, and
+                human-oversight risks, with particular attention to how
+                information is disclosed, interpreted, and acted upon in
+                human-AI interactions. By combining large-scale behavioral
+                analysis, controlled experiments, benchmark development, and
+                human-centered system design, I seek to build sociotechnical
+                foundations for AI systems that are understandable, auditable,
+                and governable.
               </p>
             </div>
           </Section>
@@ -777,6 +876,28 @@ export default async function CV() {
             <div>
               {teaching.map(item => (
                 <TimelineItem key={`${item.period}-${item.title}`} {...item} />
+              ))}
+            </div>
+          </Section>
+
+          <Section id="mentoring" title="Student Mentoring">
+            <div className="space-y-6">
+              {mentoring.map(group => (
+                <article key={group.title}>
+                  <h3 className="text-base font-semibold leading-snug text-fore-primary">
+                    {group.title}
+                  </h3>
+                  <ul className="mt-2 space-y-2 text-sm leading-6 text-fore-subtle">
+                    {group.items.map(item => (
+                      <li key={item.name} className="border-l border-back-subtle pl-4">
+                        <strong className="font-semibold text-fore-primary">
+                          {item.name}
+                        </strong>
+                        , {item.detail}
+                      </li>
+                    ))}
+                  </ul>
+                </article>
               ))}
             </div>
           </Section>

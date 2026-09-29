@@ -35,8 +35,8 @@ export function Footer() {
             <div className="flex flex-row items-center justify-center space-x-6 md:justify-end">
               <span>
                 <a
-                  href="mailto:cchen25@nd.edu"
-                  aria-label="Email cchen25@nd.edu"
+                  href="mailto:cchen343@jhu.edu"
+                  aria-label="Email cchen343@jhu.edu"
                   title="Email"
                   className="focus:text-accent"
                 >

@@ -27,6 +27,7 @@ function getVenueBadge(venue: string) {
     'UIST 2026',
     'CHI 2026',
     'IUI 2026',
+    'NeurIPS 2026',
     'UIST 2025',
     'ACL Findings 2025',
     'IUI 2025',

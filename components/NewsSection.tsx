@@ -3,6 +3,10 @@ import { useState } from 'react'
 
 const newsItems = [
   {
+    date: '09/2026',
+    content: <>Started as a Postdoctoral Fellow in the Department of Computer Science at Johns Hopkins University, advised by Yaxing Yao.</>,
+  },
+  {
     date: '05/2026',
     content: <>Started as an Applied Scientist Intern at Amazon.</>,
   },

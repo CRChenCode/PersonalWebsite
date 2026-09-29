@@ -100,7 +100,7 @@ const publicationsData = [
   },
   {
     title:
-      'The Obvious Invisible Threat: LLM-Powered GUI Agents’ Vulnerability to Fine-Print Injections',
+      'The Obvious Invisible Threat: Vulnerabilities of LLM-Powered GUI Agents to Adversarial UI Manipulations in Web Interaction Tasks',
     authors: [
       'Chaoran Chen',
       'Zhiping Zhang',
@@ -199,30 +199,38 @@ const publicationsData = [
       'Toby Jia-Jun Li',
     ],
     venue:
-      'In the Proceedings of the 31th ACM Conference on Intelligent User Interfaces (IUI 2026)',
+      'In the Proceedings of the 31st ACM Conference on Intelligent User Interfaces (IUI 2026)',
     image: 'behavioral_fabric.png',
     paperLink: 'https://dl.acm.org/doi/10.1145/3742413.3789219',
     officialLink: 'https://dl.acm.org/doi/10.1145/3742413.3789219',
     pdfLink: 'https://arxiv.org/pdf/2601.16356',
   },
   {
-    title:
-      'Why am I seeing this: Democratizing End User Auditing for Online Content Recommendations',
+    title: 'NARRA-Gym for Evaluating Interactive Narrative Agents',
     authors: [
+      'Yue Huang',
+      'Yuchen Ma',
+      'Jiayi Ye',
+      'Wenjie Wang',
+      'Zipeng Ling',
+      'Xingjian Hu',
+      'Yuexing Hao',
+      'Zichen Chen',
+      'Zhangchen Xu',
+      'Yunhong He',
+      'Zhengqing Yuan',
+      'Yujun Zhou',
+      'Kehan Guo',
       'Chaoran Chen',
-      'Leyang Li',
-      'Luke Cao',
-      'Yanfang Ye',
-      'Tianshi Li',
-      'Yaxing Yao',
-      'Toby Jia-jun Li',
+      'Toby Jia-Jun Li',
+      'Stefan Feuerriegel',
+      'Xiangliang Zhang',
     ],
     venue:
-      'In the Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology (UIST 2025)',
-    image: 'adAudit.png',
-    paperLink: 'https://dl.acm.org/doi/10.1145/3746059.3747798',
-    officialLink: 'https://dl.acm.org/doi/10.1145/3746059.3747798',
-    pdfLink: 'https://arxiv.org/pdf/2410.04917',
+      'The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026), Evaluations and Datasets Track',
+    image: 'narragym.png',
+    paperLink: 'https://arxiv.org/abs/2605.08503',
+    pdfLink: 'https://arxiv.org/pdf/2605.08503',
   },
   {
     title:
@@ -245,6 +253,48 @@ const publicationsData = [
   },
   {
     title:
+      'Careful About What App Promotion Ads Recommend! Detecting and Explaining Malware Promotion via App Promotion Graph',
+    authors: [
+      'Shang Ma*',
+      'Chaoran Chen*',
+      'Shao Yang',
+      'Shifu Hou',
+      'Toby Jia-Jun Li',
+      'Xusheng Xiao',
+      'Tao Xie',
+      'Yanfang Ye',
+    ],
+    venue:
+      'Network and Distributed System Security Symposium (NDSS 2025)',
+    image: 'ndss25.png',
+    paperLink:
+      'https://www.ndss-symposium.org/ndss-paper/careful-about-what-app-promotion-ads-recommend-detecting-and-explaining-malware-promotion-via-app-promotion-graph/',
+    officialLink:
+      'https://www.ndss-symposium.org/ndss-paper/careful-about-what-app-promotion-ads-recommend-detecting-and-explaining-malware-promotion-via-app-promotion-graph/',
+    pdfLink:
+      'https://www.ndss-symposium.org/wp-content/uploads/2025-51-paper.pdf',
+  },
+  {
+    title:
+      'Why am I seeing this: Democratizing End User Auditing for Online Content Recommendations',
+    authors: [
+      'Chaoran Chen',
+      'Leyang Li',
+      'Luke Cao',
+      'Yanfang Ye',
+      'Tianshi Li',
+      'Yaxing Yao',
+      'Toby Jia-jun Li',
+    ],
+    venue:
+      'In the Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology (UIST 2025)',
+    image: 'adAudit.png',
+    paperLink: 'https://dl.acm.org/doi/10.1145/3746059.3747798',
+    officialLink: 'https://dl.acm.org/doi/10.1145/3746059.3747798',
+    pdfLink: 'https://arxiv.org/pdf/2410.04917',
+  },
+  {
+    title:
       'CLEAR: Towards Contextual LLM-Empowered Privacy Policy Analysis and Risk Generation for Large Language Model Applications',
     authors: [
       'Chaoran Chen',
@@ -259,29 +309,6 @@ const publicationsData = [
     paperLink: 'https://dl.acm.org/doi/10.1145/3708359.3712156',
     officialLink: 'https://dl.acm.org/doi/10.1145/3708359.3712156',
     pdfLink: 'https://arxiv.org/pdf/2410.13387',
-  },
-  {
-    title:
-      'Careful About What App Promotion Ads Recommend! Detecting and Explaining Malware Promotion via App Promotion Graph',
-    authors: [
-      'Shang Ma*',
-      'Chaoran Chen*',
-      'Shao Yang',
-      'Shifu Hou',
-      'Toby Jia-Jun Li',
-      'Xusheng Xiao',
-      'Tao Xie',
-      'Yanfang Ye',
-    ],
-    venue:
-      'Network and Distributed System Security Symposium ((NDSS 2025)',
-    image: 'ndss25.png',
-    paperLink:
-      'https://www.ndss-symposium.org/ndss-paper/careful-about-what-app-promotion-ads-recommend-detecting-and-explaining-malware-promotion-via-app-promotion-graph/',
-    officialLink:
-      'https://www.ndss-symposium.org/ndss-paper/careful-about-what-app-promotion-ads-recommend-detecting-and-explaining-malware-promotion-via-app-promotion-graph/',
-    pdfLink:
-      'https://www.ndss-symposium.org/wp-content/uploads/2025-51-paper.pdf',
   },
   {
     title:
@@ -305,25 +332,25 @@ const publicationsData = [
 
 const researchOverview = [
   {
-    eyebrow: 'Contextual scaffolds',
-    title: 'Supporting preference-aligned decisions in LLM workflows',
-    body: 'I design interaction scaffolds that surface privacy- and security-relevant signals at the right moment, in the right context, and in forms that match users’ immediate goals and mental models.',
+    eyebrow: 'Agent auditing',
+    title: 'Evaluating and auditing AI agents at scale',
+    body: 'I run large-scale behavioral analyses of real-world coding, GUI, and tool-use agent sessions, and build benchmarks that reveal the gap between clean-task performance and failure-aware, trustworthy behavior.',
   },
   {
-    eyebrow: 'Experiential auditing',
-    title: 'Turning privacy hypotheses into observable evidence',
-    body: 'I build empathy-based and persona-based sandboxes that let people test how personal information changes AI-powered systems, transforming opaque inferences into concrete, inspectable outcomes.',
+    eyebrow: 'Privacy & security scaffolds',
+    title: 'Making AI-driven decisions transparent and contestable',
+    body: 'I design interaction scaffolds and experiential auditing tools that surface privacy- and security-relevant signals at the right moment, turning opaque AI inferences into concrete, inspectable, and correctable outcomes.',
   },
   {
-    eyebrow: 'Agency feedback loops',
-    title: 'Connecting governance, oversight, and model behavior',
-    body: 'My future work develops feedback loops across institutional governance, cognitively calibrated oversight interfaces, and model alignment so users can contest and correct unsafe AI behavior.',
+    eyebrow: 'Human oversight',
+    title: 'Designing oversight mechanisms for autonomous agents',
+    body: 'I study adversarial interfaces, dark patterns, and oversight strategies for computer-use agents, building interfaces and evaluation frameworks that let people catch and correct unsafe agent behavior.',
   },
 ]
 
 const links = [
   {
-    href: 'mailto:cchen25@nd.edu',
+    href: 'mailto:cchen343@jhu.edu',
     label: 'Email',
     icon: MailAt24,
   },
@@ -378,37 +405,37 @@ export default async function Page() {
                 Chaoran Chen
               </h1>
               <p className="mt-2 text-sm leading-5 text-fore-primary">
-                Ph.D. in Computer Science and Engineering
+                Postdoctoral Fellow
               </p>
               <div className="mt-3 space-y-1 text-sm leading-5 text-fore-subtle">
                 <a
-                  href="https://cse.nd.edu/"
+                  href="https://www.cs.jhu.edu/"
                   className="block font-medium text-teal-700 hover:underline dark:text-teal-400"
                 >
-                  Department of Computer Science and Engineering
+                  Department of Computer Science
                 </a>
                 <a
-                  href="https://engineering.nd.edu/"
+                  href="https://engineering.jhu.edu/"
                   className="block font-medium text-teal-700 hover:underline dark:text-teal-400"
                 >
-                  College of Engineering
+                  Whiting School of Engineering
                 </a>
                 <a
-                  href="https://www.nd.edu/"
+                  href="https://www.jhu.edu/"
                   className="block font-medium text-teal-700 hover:underline dark:text-teal-400"
                 >
-                  University of Notre Dame
+                  Johns Hopkins University
                 </a>
               </div>
 
               <ul className="mt-4 space-y-1 border-t border-back-subtle pt-3 text-sm leading-5 text-fore-subtle">
-                <li>Notre Dame, IN 46556 USA</li>
+                <li>Baltimore, MD 21218 USA</li>
                 <li>
                   <a
-                    href="mailto:cchen25@nd.edu"
+                    href="mailto:cchen343@jhu.edu"
                     className="font-medium text-teal-700 hover:underline dark:text-teal-400"
                   >
-                    cchen25@nd.edu
+                    cchen343@jhu.edu
                   </a>
                 </li>
                 <li>
@@ -456,7 +483,17 @@ export default async function Page() {
               privacy and security.
             </h2>
             <p className="mt-4 text-base leading-7 text-fore-subtle">
-              I received my Ph.D. in Computer Science and Engineering from the{' '}
+              I am a Postdoctoral Fellow in the Department of Computer Science
+              at{' '}
+              <a
+                href="https://www.jhu.edu/"
+                className="font-medium text-teal-700 hover:underline dark:text-teal-400"
+              >
+                Johns Hopkins University
+              </a>
+              , advised by Dr. Yaxing Yao. I received my Ph.D. in Computer
+              Science and Engineering from
+              the{' '}
               <a
                 href="https://www.nd.edu/"
                 className="font-medium text-teal-700 hover:underline dark:text-teal-400"
@@ -477,11 +514,13 @@ export default async function Page() {
               >
                 Dr. Yanfang Ye
               </a>
-              . My research lies at the intersection of human-computer interaction, 
-              usable privacy and security, and LLM agents. I design systems that 
-              make AI behavior more transparent, contestable, and aligned with 
-              human expectations, from contextual privacy scaffolds to experiential 
-              auditing tools and oversight mechanisms for AI agents.
+              . My research lies at the intersection of human-computer
+              interaction, usable privacy and security, and LLM and
+              computer-use agents. I design empirical methods and interactive
+              systems that evaluate AI agents across privacy, security,
+              reliability, and human-oversight risks, from contextual privacy
+              scaffolds to experiential auditing tools and oversight
+              mechanisms for autonomous agents.
             </p>
           </section>
 
