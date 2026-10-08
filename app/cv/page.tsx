@@ -181,7 +181,7 @@ const journalPapers: CVPublication[] = [
 
 const conferencePapers: CVPublication[] = [
   {
-    id: 'C.15',
+    id: 'C.18',
     year: '2026',
     venue:
       'Accepted to the 3rd Conference on Language Modeling (COLM 2026)',
@@ -191,7 +191,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://arxiv.org/abs/2604.22191',
   },
   {
-    id: 'C.14',
+    id: 'C.17',
     year: '2026',
     venue:
       'Accepted to the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)',
@@ -202,7 +202,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://arxiv.org/abs/2605.29442',
   },
   {
-    id: 'C.13',
+    id: 'C.16',
     year: '2026',
     venue:
       'Accepted to Findings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP Findings 2026)',
@@ -213,7 +213,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://arxiv.org/abs/2606.06388',
   },
   {
-    id: 'C.12',
+    id: 'C.15',
     year: '2026',
     venue:
       'Accepted to the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026)',
@@ -224,7 +224,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://arxiv.org/abs/2604.00436',
   },
   {
-    id: 'C.11',
+    id: 'C.14',
     year: '2026',
     venue:
       'Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI 2026)',
@@ -235,7 +235,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://dl.acm.org/doi/10.1145/3772318.3791568',
   },
   {
-    id: 'C.10',
+    id: 'C.13',
     year: '2026',
     venue:
       'Accepted to the 39th Annual ACM Symposium on User Interface Software and Technology (UIST 2026)',
@@ -246,7 +246,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://arxiv.org/abs/2605.04029',
   },
   {
-    id: 'C.9',
+    id: 'C.12',
     year: '2026',
     venue:
       'Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI 2026)',
@@ -257,7 +257,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://dl.acm.org/doi/10.1145/3772318.3790879',
   },
   {
-    id: 'C.8',
+    id: 'C.11',
     year: '2026',
     venue:
       'Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI 2026)',
@@ -269,7 +269,7 @@ const conferencePapers: CVPublication[] = [
     note: 'Best Paper Honorable Mention Award',
   },
   {
-    id: 'C.7',
+    id: 'C.10',
     year: '2026',
     venue:
       'Proceedings of the 31st ACM Conference on Intelligent User Interfaces (IUI 2026)',
@@ -280,7 +280,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://dl.acm.org/doi/10.1145/3742413.3789219',
   },
   {
-    id: 'C.6',
+    id: 'C.9',
     year: '2026',
     venue:
       'The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026), Evaluations and Datasets Track',
@@ -290,9 +290,10 @@ const conferencePapers: CVPublication[] = [
     link: 'https://arxiv.org/abs/2605.08503',
   },
   {
-    id: 'C.5',
+    id: 'C.8',
     year: '2025',
-    venue: 'Findings of the Association for Computational Linguistics (ACL 2025 Findings)',
+    venue:
+      'Findings of the 63rd Annual Meeting of the Association for Computational Linguistics (ACL Findings 2025)',
     title:
       'Towards a Design Guideline for RPA Evaluation: A Survey of Large Language Model-Based Role-Playing Agents',
     authors:
@@ -300,7 +301,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://aclanthology.org/2025.findings-acl.938/',
   },
   {
-    id: 'C.4',
+    id: 'C.7',
     year: '2025',
     venue: 'The Network and Distributed System Security Symposium (NDSS 2025)',
     title:
@@ -310,7 +311,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://www.ndss-symposium.org/ndss-paper/careful-about-what-app-promotion-ads-recommend-detecting-and-explaining-malware-promotion-via-app-promotion-graph/',
   },
   {
-    id: 'C.3',
+    id: 'C.6',
     year: '2025',
     venue:
       'Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology (UIST 2025)',
@@ -321,7 +322,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://dl.acm.org/doi/10.1145/3746059.3747798',
   },
   {
-    id: 'C.2',
+    id: 'C.5',
     year: '2025',
     venue:
       'Proceedings of the 30th ACM Conference on Intelligent User Interfaces (IUI 2025)',
@@ -332,7 +333,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://dl.acm.org/doi/10.1145/3708359.3712156',
   },
   {
-    id: 'C.1',
+    id: 'C.4',
     year: '2024',
     venue:
       'Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI 2024)',
@@ -341,6 +342,36 @@ const conferencePapers: CVPublication[] = [
     authors:
       'Chaoran Chen, Weijun Li, Wenxin Song, Yanfang Ye, Yaxing Yao, and Toby Jia-Jun Li',
     link: 'https://dl.acm.org/doi/10.1145/3613904.3642363',
+  },
+  {
+    id: 'C.3',
+    year: '2022',
+    venue:
+      'Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology (UIST 2022)',
+    title:
+      'ARDW: An Augmented Reality Workbench for Printed Circuit Board Debugging',
+    authors:
+      'Ishan Chatterjee, Tadeusz Pforte, Aspen Tng, Farshid Salemi Parizi, Chaoran Chen, and Shwetak Patel',
+    link: 'https://dl.acm.org/doi/10.1145/3526113.3545684',
+  },
+  {
+    id: 'C.2',
+    year: '2021',
+    venue:
+      'Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI 2021)',
+    title:
+      'Patterns for Representing Knowledge Graphs to Communicate Situational Knowledge of Service Robots',
+    authors:
+      'Shengchen Zhang, Zixuan Wang, Chaoran Chen, Yi Dai, Lyumanshan Ye, and Xiaohua Sun',
+    link: 'https://dl.acm.org/doi/10.1145/3411764.3445767',
+  },
+  {
+    id: 'C.1',
+    year: '2019',
+    venue: 'Proceedings of the AAAI Conference on Artificial Intelligence (AAAI 2019)',
+    title: 'AI-Sketcher: A Deep Generative Model for Producing High-Quality Sketches',
+    authors: 'Nan Cao, Xin Yan, Yang Shi, and Chaoran Chen',
+    link: 'https://ojs.aaai.org/index.php/AAAI/article/view/4103',
   },
 ]
 

@@ -276,7 +276,7 @@ const publicationsData = [
   },
   {
     title:
-      'Why am I seeing this: Democratizing End User Auditing for Online Content Recommendations',
+      'Why Am I Seeing This: Democratizing End User Auditing for Online Content Recommendations',
     authors: [
       'Chaoran Chen',
       'Leyang Li',
