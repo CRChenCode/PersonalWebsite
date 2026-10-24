@@ -99,6 +99,10 @@ const entryGridClass = 'grid gap-3 py-3 sm:grid-cols-[132px_minmax(0,1fr)]'
 
 const honors = [
   {
+    title: 'Privacy Innovation Award',
+    detail: 'IEEE ISoPE, 2026',
+  },
+  {
     title: 'Aspen Cyber Summit Scholar',
     detail: '2026',
     link: 'https://www.aspencybersummit.org/scholars',
@@ -181,7 +185,7 @@ const journalPapers: CVPublication[] = [
 
 const conferencePapers: CVPublication[] = [
   {
-    id: 'C.18',
+    id: 'C.19',
     year: '2026',
     venue:
       'Accepted to the 3rd Conference on Language Modeling (COLM 2026)',
@@ -191,7 +195,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://arxiv.org/abs/2604.22191',
   },
   {
-    id: 'C.17',
+    id: 'C.18',
     year: '2026',
     venue:
       'Accepted to the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)',
@@ -202,7 +206,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://arxiv.org/abs/2605.29442',
   },
   {
-    id: 'C.16',
+    id: 'C.17',
     year: '2026',
     venue:
       'Accepted to Findings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP Findings 2026)',
@@ -213,7 +217,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://arxiv.org/abs/2606.06388',
   },
   {
-    id: 'C.15',
+    id: 'C.16',
     year: '2026',
     venue:
       'Accepted to the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026)',
@@ -224,7 +228,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://arxiv.org/abs/2604.00436',
   },
   {
-    id: 'C.14',
+    id: 'C.15',
     year: '2026',
     venue:
       'Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI 2026)',
@@ -235,7 +239,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://dl.acm.org/doi/10.1145/3772318.3791568',
   },
   {
-    id: 'C.13',
+    id: 'C.14',
     year: '2026',
     venue:
       'Accepted to the 39th Annual ACM Symposium on User Interface Software and Technology (UIST 2026)',
@@ -246,7 +250,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://arxiv.org/abs/2605.04029',
   },
   {
-    id: 'C.12',
+    id: 'C.13',
     year: '2026',
     venue:
       'Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI 2026)',
@@ -257,7 +261,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://dl.acm.org/doi/10.1145/3772318.3790879',
   },
   {
-    id: 'C.11',
+    id: 'C.12',
     year: '2026',
     venue:
       'Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI 2026)',
@@ -269,7 +273,7 @@ const conferencePapers: CVPublication[] = [
     note: 'Best Paper Honorable Mention Award',
   },
   {
-    id: 'C.10',
+    id: 'C.11',
     year: '2026',
     venue:
       'Proceedings of the 31st ACM Conference on Intelligent User Interfaces (IUI 2026)',
@@ -280,7 +284,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://dl.acm.org/doi/10.1145/3742413.3789219',
   },
   {
-    id: 'C.9',
+    id: 'C.10',
     year: '2026',
     venue:
       'The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026), Evaluations and Datasets Track',
@@ -290,7 +294,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://arxiv.org/abs/2605.08503',
   },
   {
-    id: 'C.8',
+    id: 'C.9',
     year: '2025',
     venue:
       'Findings of the 63rd Annual Meeting of the Association for Computational Linguistics (ACL Findings 2025)',
@@ -301,7 +305,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://aclanthology.org/2025.findings-acl.938/',
   },
   {
-    id: 'C.7',
+    id: 'C.8',
     year: '2025',
     venue: 'The Network and Distributed System Security Symposium (NDSS 2025)',
     title:
@@ -311,7 +315,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://www.ndss-symposium.org/ndss-paper/careful-about-what-app-promotion-ads-recommend-detecting-and-explaining-malware-promotion-via-app-promotion-graph/',
   },
   {
-    id: 'C.6',
+    id: 'C.7',
     year: '2025',
     venue:
       'Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology (UIST 2025)',
@@ -322,7 +326,7 @@ const conferencePapers: CVPublication[] = [
     link: 'https://dl.acm.org/doi/10.1145/3746059.3747798',
   },
   {
-    id: 'C.5',
+    id: 'C.6',
     year: '2025',
     venue:
       'Proceedings of the 30th ACM Conference on Intelligent User Interfaces (IUI 2025)',
@@ -331,6 +335,16 @@ const conferencePapers: CVPublication[] = [
     authors:
       'Chaoran Chen, Daodao Zhou, Yanfang Ye, Toby Jia-jun Li, and Yaxing Yao',
     link: 'https://dl.acm.org/doi/10.1145/3708359.3712156',
+  },
+  {
+    id: 'C.5',
+    year: '2024',
+    venue:
+      'Joint European Conference on Machine Learning and Knowledge Discovery in Databases (ECML PKDD 2024)',
+    title: 'Symbolic Prompt Tuning Completes the App Promotion Graph',
+    authors:
+      'Zhongyu Ouyang, Chunhui Zhang, Shifu Hou, Shang Ma, Chaoran Chen, Toby Jia-Jun Li, Xusheng Xiao, Chuxu Zhang, and Yanfang Ye',
+    link: 'https://doi.org/10.1007/978-3-031-70381-2_12',
   },
   {
     id: 'C.4',
@@ -436,6 +450,17 @@ const workshopPapers: CVPublication[] = [
 ]
 
 const lightlyReviewedPublications: CVPublication[] = [
+  {
+    id: 'L.3',
+    year: '2026',
+    venue:
+      'Extended Abstracts of the ACM Conference on Human Factors in Computing Systems (CHI EA 2026)',
+    title:
+      'From Human-Human Collaboration to Human-Agent Collaboration: A Vision, Design Philosophy, and an Empirical Framework for Achieving Successful Partnerships Between Humans and LLM Agents',
+    authors:
+      'Bingsheng Yao, Chaoran Chen, April Yi Wang, Tongshuang Wu, Toby Jia-Jun Li, and Dakuo Wang',
+    link: 'https://dl.acm.org/doi/full/10.1145/3772363.3778744',
+  },
   {
     id: 'L.2',
     year: '2026',
